@@ -4,8 +4,7 @@
     < meta  juego de caracteres =" UTF-8 " >
     < meta  nombre =" ventana gráfica " contenido =" ancho = ancho del dispositivo, escala inicial = 1,0 " >
     < título > Inicio | Funkoshop </ título >
-
-    < enlace  rel =" hoja de estilo " href =" ./css/index.css " >
+    <enlace  rel =" hoja de estilo " href =" ./css/index.css "> 
 </cabeza> _ _
 < cuerpo >
     < clase de encabezado  =" encabezado de página " > <!--Inicio Encabezado-->
