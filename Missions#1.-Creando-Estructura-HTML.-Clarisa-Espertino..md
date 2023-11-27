@@ -1,6 +1,4 @@
 Creando Estructura con HTML:
-
-<!--Maquetacion HTML-->
 <!DOCTYPE html>
 <html lang="en">
 <head>
